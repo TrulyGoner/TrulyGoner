@@ -63,9 +63,9 @@ const developer = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/TrulyGoner/SoundMap"> SoundMap</a></h4>
-      <p>Интерактивная карта с визуализацией аудио-пространств и эмбиент-звуков.</p>
-      <code>TypeScript</code> <code>React</code> <code>Web Audio</code>
+      <h4><a href="https://github.com/TrulyGoner/Frontend-Internals"> Frontend-Iternals</a></h4>
+      <p>Песочница для изучения работы браузера и компонентов</p>
+      <code>TypeScript</code> <code>React</code> <code>Frontend-Iternals</code>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/TrulyGoner/CineMatch"> CineMatch</a></h4>
